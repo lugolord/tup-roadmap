@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@font-face {
+  font-family: "Inter";
+  font-display: swap;
+  src: url("./assets/fonts/Inter/Inter-VariableFont_opsz\,wght.ttf") format("truetype");
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}
