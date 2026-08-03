@@ -65,7 +65,7 @@ Facilitar el seguimiento del avance académico y ayudar a planificar la cursada 
 
 - 📧 Email: <luisgonz.dev@gmail.com>
 - 💼 LinkedIn: <https://linkedin.com/in/luisgonzr>
-- 🐙 GitHub: <https://github.com/luisgonzr>
+- 🐙 GitHub: <https://github.com/lugolord>
 - 🌐 Portfolio: <https://luisgonzdev.online>
 
 Las sugerencias, reportes de errores y contribuciones son siempre bienvenidas.
